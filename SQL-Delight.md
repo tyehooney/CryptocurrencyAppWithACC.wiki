@@ -4,7 +4,7 @@
     - Room을 사용하는 것보다 쿼리 작성의 자유도가 높지만 Create, Insert, Delete, Update와 같은 메소드 제공 x -> **sql문을 더 많이 써야 함**
 - SQL Delight github : https://github.com/cashapp/sqldelight
 
-#### 프로젝트 적용
+### 프로젝트 적용
 - 프로젝트 수준 gradle에 sql delight dependency 적용
 ``` groovy
 buildscript {
