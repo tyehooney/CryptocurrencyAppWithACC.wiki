@@ -59,7 +59,7 @@ fun CoinListItem(
 ```
 #### Compose에서의 Navigation
 - nav_graph.xml을 사용하지 않고 화면 라우팅 가능
-- 사용자 지정 string으로 만든 route와 그 route에 보여줄 화면에 대한 Compose method로 composable method로 경로 설정
+- 사용자 지정 string으로 만든 route와 그 route에 보여줄 화면에 대한 composable method로 경로 설정
 - url을 사용하는 것과 유사하게 '/'로 parameter 설정 가능
   - 전달받은 parameter 값은 다음 화면 ViewModel 객체의 SavedStateHandle 객체를 통하여 가져올 수 있음
 ``` kotlin
